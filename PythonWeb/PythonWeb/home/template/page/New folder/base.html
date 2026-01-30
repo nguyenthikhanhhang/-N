@@ -1,0 +1,15 @@
+<!-- templates/base.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Trang chủ{% endblock %}</title>
+</head>
+<body>
+    Nội Dung
+    {% block content %}
+    <!-- Đây là nơi nội dung của các trang con sẽ hiển thị -->
+    {% endblock %}
+</body>
+</html>

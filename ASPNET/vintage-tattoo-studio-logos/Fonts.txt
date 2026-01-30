@@ -1,0 +1,17 @@
+Fonts used in this design:
+
+Font: ChunkFive
+Author: The League of Moveable Type
+Url: http://www.fontsquirrel.com/fonts/ChunkFive
+
+Font: College
+Author: Matthew Welch
+Url: http://www.fontsquirrel.com/fonts/College
+
+Font: Lobster
+Author: Impallari Type
+Url: http://www.fontsquirrel.com/fonts/Lobster
+
+Font: Bebas Neue
+Author: Fontfabric
+Url: http://www.fontsquirrel.com/fonts/bebas-neue
